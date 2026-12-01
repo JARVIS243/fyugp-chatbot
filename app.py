@@ -178,9 +178,6 @@ with col1:
     <a href="https://keralauniversity.ac.in/" target="_blank">
         <button>🏛️ University Site</button>
     </a>
-    <a href="https://slcm.keralauniversity.ac.in/" target="_blank">
-        <button>📚 SLCM PORTAL</button>
-    </a>
     <a href="https://kerala.kreap.co.in/" target="_blank">
         <button>📚 KREAP PORTAL</button>
     </a>
