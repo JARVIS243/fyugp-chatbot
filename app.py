@@ -231,7 +231,7 @@ with col2:
             answer = (
                 "Aju is a passionate and creative student with a strong interest in building useful and innovative digital tools. "
                 "Aju lived in Eravankara. Instagram id : "
-                "<a href='https://www.instagram.com/aaram.thampuran__/#' target='_blank'>@aaram.thamburan__</a> "
+                "<a href='https://www.instagram.com/_.aju_.krishna_?utm_source=ig_web_button_share_sheet&avpt=ZDNlZDc0MzIxNw==' target='_blank'>@_.aju_.krishna_</a> "
                 "Follow him on instagram. "
                 "He is now studying in the CAS MAVELIKARA in the Bsc Computer Science. "
                 "Always eager to learn, Aju enjoys turning ideas into real projects—especially web apps and educational tools that help others. "
